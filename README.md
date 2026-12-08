@@ -365,13 +365,3 @@ Blindle models descriptions of wine, not physical sensory measurements. Wine rev
 The dataset is not a balanced or representative sample of all wines. Local language models may introduce extraction errors, and ontology mappings may collapse meaningful distinctions. Correlated clues can produce overconfident probabilistic predictions. These limitations should be investigated and reported rather than obscured by a single aggregate accuracy score.
 
 No experimental metrics, deployed application or validated human-versus-machine results are claimed at this stage.
-
-## Acknowledgements and licensing
-
-The intended dataset originates from Wine Enthusiast reviews distributed through the Kaggle Wine Reviews dataset. Any third-party ontology, pretrained language model or sensory vocabulary used in the implementation should receive explicit attribution, with its version and applicable licence recorded.
-
-The repository's own software licence is to be selected by the project author. Third-party data and model terms remain separate from the project's software licence.
-
----
-
-Blindle is a personal project at the intersection of wine, sensory perception and machine learning. Its objective is to turn a genuinely ambiguous classification problem into a small, reproducible and engaging game, with particular attention to what a model knows, what it does not know, and how its predictions evolve as new evidence is revealed.
